@@ -137,7 +137,7 @@ end of speech.
 | ml.g6.2xlarge | NVIDIA L4 | 64 | 204 ms | |
 | ml.g5.xlarge | NVIDIA A10G | 64 | 143 ms | |
 | ml.g6e.xlarge | NVIDIA L40S | 96 | 90 ms | Lowest latency |
-| ml.g7e.2xlarge | NVIDIA Blackwell | not yet measured | | Version 1.0.2 or later |
+| ml.g7e.2xlarge | NVIDIA Blackwell | 96 | 96 ms | Version 1.0.2 or later |
 
 Streams are for Finch Global. Finch Indic stayed under 165 ms (p90) at 64 streams on
 every instance above; our Hindi test set did not allow higher loads. With a single
