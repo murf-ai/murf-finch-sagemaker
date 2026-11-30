@@ -1,14 +1,14 @@
 {
   "global": {
-    "version": "1.0.1",
+    "version": "1.0.3",
     "arns": {
-      "us-east-2": "arn:aws:sagemaker:us-east-2:057799348421:model-package/murf-finch-stt-global-1-0-1-cf1303542db23dd8be92e8fed80e4762"
+      "us-east-2": "arn:aws:sagemaker:us-east-2:057799348421:model-package/murf-finch-stt-global-1-0-3-666d28c39d1c354b8aebaf11f8e20237"
     }
   },
   "indic": {
-    "version": "1.0.1",
+    "version": "1.0.3",
     "arns": {
-      "us-east-2": "arn:aws:sagemaker:us-east-2:057799348421:model-package/murf-finch-stt-indic-1-0-1-16b758974ab13df98271f64e2c7822cb"
+      "us-east-2": "arn:aws:sagemaker:us-east-2:057799348421:model-package/murf-finch-stt-indic-1-0-3-12c316670e70327992f4eebf56052c58"
     }
   }
 }
