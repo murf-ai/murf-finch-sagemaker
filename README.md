@@ -322,6 +322,14 @@ ml.g5.2xlarge: 66 ms at 1 stream, 106 ms at 32, 150 ms at 64, 222 ms at 96. See
 - Endpoint logs in Amazon CloudWatch contain one line per request with status and
   timing, never audio or transcript text.
 
+## Outside AWS, or air-gapped
+
+The same Finch models also runs on your own NVIDIA GPUs, in your data centre,
+another cloud, Kubernetes, or a network with no internet access:
+[Murf On-Prem](https://murf.ai/api/docs/on-premise/overview). Its requirements,
+install steps and API are public; the bundle and license come with an agreement
+with Murf.
+
 ## Support
 
 Email [support@murf.ai](mailto:support@murf.ai) with your AWS Region, instance type,
